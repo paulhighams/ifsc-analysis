@@ -27,3 +27,19 @@ ifsc-analysis = "ifsc_analysis:main"
 [build-system]
 requires = ["uv_build>=0.13.6,<0.14.0"]
 build-backend = "uv_build"
+
+[tool.ruff]
+# Set maximum line length (88 is the Black/Ruff default)
+line-length = 88
+
+# Target your project's Python version
+target-version = "py315"
+
+[tool.ruff.lint]
+# Enable Pyflakes (F), pycodestyle (E, W), and isort (I)
+select = ["E", "F", "W", "I"]
+ignore = []
+
+[tool.ruff.format]
+# Use double quotes for strings
+quote-style = "double"
