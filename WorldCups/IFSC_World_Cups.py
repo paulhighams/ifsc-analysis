@@ -1,22 +1,20 @@
-import streamlit as st
 import pandas as pd
+import streamlit as st
 
-df_latest_comps = pd.read_csv('WorldCups/report_files/latest_comps.csv')
-df_world_cups = df_latest_comps[df_latest_comps['theEventType'] == 'World Cup']
+df_latest_comps = pd.read_csv("WorldCups/report_files/latest_comps.csv")
+df_world_cups = df_latest_comps[df_latest_comps["theEventType"] == "World Cup"]
 
-st.set_page_config(
-    page_title="World Cups",
-    page_icon="👋",
-	layout="centered"
+st.set_page_config(page_title="World Cups", page_icon="👋", layout="centered")
+
+st.write(
+    "# Welcome to statistics about the World Cups for World Climbing! :person_climbing: "
 )
-
-st.write("# Welcome to statistics about the World Cups for World Climbing! :person_climbing: ")
 
 st.sidebar.success("Select an analysis from the sidebar.")
 
-st.subheader ("Latest event results included")
+st.subheader("Latest event results included")
 
-st.dataframe (df_world_cups, height=200, width=1300, hide_index=True)
+st.dataframe(df_world_cups, height=200, width=1300, hide_index=True)
 
 
 st.markdown(

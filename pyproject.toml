@@ -17,6 +17,7 @@ dependencies = [
     "plotly>=7.3.0",
     "plotly-express>=0.4.1",
     "requests",
+    "ruff>=0.17.8",
     "streamlit>=1.69.0",
 ]
 
